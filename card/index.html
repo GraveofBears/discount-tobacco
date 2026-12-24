@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merry Christmas from Joel and Raven!</title>
+<meta name="theme-color" content="#1b2048">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Merry Christmas from Joel and Raven!">
+<meta property="og:description" content="A Christmas card, and a night shift at Discount Tobacco.">
+<meta property="og:image" content="https://graveofbears.github.io/discount-tobacco/card/scene.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Susie stands unsmiling in a Santa hat outside the snowy shop, with a cop, a drag queen, the Grim Reaper, an alien, a dog and a goose.">
+<meta property="og:url" content="https://graveofbears.github.io/discount-tobacco/card/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+body{--dark:#1b2048;--accent:#b72322;background-color:var(--dark);background-image:radial-gradient(circle,#fff7 1px,transparent 2px),radial-gradient(circle,#fff4 1px,transparent 1.8px);background-size:85px 91px,53px 67px;background-position:0 0,27px 29px;margin:0;display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:clamp(10px,3vw,30px);text-align:center;color:var(--dark);font-family:Georgia,serif}
+@media (prefers-reduced-motion:no-preference){body{animation:snow 14s linear infinite}@keyframes snow{to{background-position:0 91px,27px 163px}}}
+main{border-radius:18px;background:#fff5dc;box-shadow:0 14px 42px #0006,inset 0 0 0 3px #ffeac2,inset 0 0 0 5px #bc8a3f;padding:10px;width:min(100%,560px);overflow:hidden}
+img{width:100%;height:auto;aspect-ratio:1200/630;display:block;border-radius:10px 10px 0 0}
+article{padding:0 clamp(6px,3vw,22px) 12px}
+h1{color:var(--accent);letter-spacing:-.05em;font:bold italic clamp(32px,8.9vw,51px)/1.1 Georgia,serif;margin:15px 0 10px}
+h2{font:bold clamp(21px,5vw,26px)/1.2 Georgia,serif;text-wrap:balance;margin:0;overflow-wrap:anywhere}
+p{font:clamp(19px,4.6vw,22px)/1.34 Georgia,serif;margin:0 auto 14px;text-wrap:pretty}
+.from{font:italic bold clamp(22px,5.4vw,27px)/1.2 Georgia,serif;color:var(--accent);margin-bottom:20px}
+aside{display:flex;align-items:center;justify-content:center;gap:11px;color:#ab7529;font-size:20px;margin:9px auto;width:68%}
+aside:before,aside:after{content:"";height:1px;background:#bd924e;flex:1}
+a{background:var(--accent);color:white;display:block;text-decoration:none;border-radius:12px;padding:16px 6px;font:bold clamp(20px,4.9vw,24px)/1.2 Arial,sans-serif;box-shadow:0 4px 0 #431711}
+a:focus-visible{outline:4px solid #db9423;outline-offset:5px}
+a:hover{filter:brightness(1.12)}
+</style></head>
+<body><main><img alt="Susie stands unsmiling in a Santa hat outside the snowy shop, with a cop, a drag queen, the Grim Reaper, an alien, a dog and a goose." src="scene.jpg" width="1200" height="630"><article>
+<h1>Merry Christmas!</h1>
+<h2 id="to" hidden></h2>
+<aside aria-hidden="true">✦ ❄ ✦</aside>
+<p>We were going to get you something nice. Instead, we got you a night shift. Card everybody, watch the kids by the candy, and don’t trust the goose.</p>
+<p class="from">Love, Joel and Raven</p>
+<a href="../">Play Discount Tobacco  ›</a>
+</article></main>
+<script>
+// Add ?to=Name to the link to put a name on the card.
+const to = (new URLSearchParams(location.search).get("to") || "").trim().slice(0, 60);
+if (to) { const h = document.getElementById("to"); h.textContent = "To " + to; h.hidden = false; }
+</script>
+</body></html>
